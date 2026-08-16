@@ -220,33 +220,6 @@ university-management-system/
    ```
    Open your browser and navigate to **`http://127.0.0.1:8000`**.
 
----
-
-## 👥 Default Test Credentials
-
-Use these seeded accounts to log in to the respective portals:
-
-### 🔑 Administrator Portal
-| User ID | Full Name | Password | Role |
-| :--- | :--- | :--- | :--- |
-| **`admin`** | Administrator | `Admin123456` | Admin |
-
-### 👨‍🏫 Teacher Portal
-| User ID | Full Name | Email | Password | Department |
-| :--- | :--- | :--- | :--- | :--- |
-| **`T001`** | Dr. Ahmed | `ahmed@example.com` | `Ahmed123456` | Computer Science |
-| **`T002`** | Dr. Sarah | `sarah@university.edu` | `Teacher123456` | Computer Science |
-| **`T003`** | Ali Ashar | `aliasharshafique@edu.pk` | `Teacher123456` | Computer Science |
-
-### 🎓 Student Portal
-| User ID | Full Name | Email | Password | Assigned Advisor |
-| :--- | :--- | :--- | :--- | :--- |
-| **`S001`** | Ali Raza | `ali.raza@university.edu` | `Student123456` | Dr. Ahmed (`T001`) |
-| **`S002`** | Usman | `usman@university.edu` | `StudentNew123` | Dr. Ahmed (`T001`) |
-| **`S003`** | Shan | `shan@university.edu` | `Student123456` | Dr. Sarah (`T002`) |
-| **`S004`** | John Doe | `john@university.edu` | `Student123456` | Dr. Sarah (`T002`) |
-
----
 
 ## 🛡️ License
 
